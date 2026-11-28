@@ -1,6 +1,6 @@
-# Descarga y Consolidación de Créditos Directos y Depósitos por Oficinas (SBS)
+# DescargaArchivosSBS: Descarga y Consolidación de Créditos Directos y Depósitos por Oficinas (SBS)
 
-Sistema automatizado en Python para la extracción, normalización y consolidación de la información estadística mensual de **Créditos Directos y Depósitos por Oficinas** publicada por la Superintendencia de Banca, Seguros y AFP (SBS) del Perú a partir del año **2026**.
+Descarga de archivos de la SBS para la elaboración de benchmarks y análisis integral del sistema financiero peruano. Sistema automatizado en Python para la extracción, normalización y consolidación de la información estadística mensual de **Créditos Directos y Depósitos por Oficinas** publicada por la Superintendencia de Banca, Seguros y AFP (SBS) del Perú para los años **2025 y 2026**.
 
 ---
 
