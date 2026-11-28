@@ -2,7 +2,7 @@
 chcp 65001 > nul
 setlocal
 
-set "PATH=C:\Users\rbravo\AppData\Local\Programs\Git\cmd;%PATH%"
+set "PATH=C:\Users\rbravo\AppData\Local\Programs\Git\cmd;C:\Users\rbravo\AppData\Local\Programs\Git\ucrt64\bin;C:\Users\rbravo\AppData\Local\Programs\Git\bin;%PATH%"
 
 cd /d "%~dp0"
 
