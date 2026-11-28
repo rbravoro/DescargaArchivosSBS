@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Ambientes virtuales
+venv/
+env/
+.env
+
+# Archivos de datos descargados y generados (evitar subir binarios pesados a GitHub)
+data/raw/*
+!data/raw/.gitkeep
+data/procesado/*
+!data/procesado/.gitkeep
+
+# Registros de ejecuciones y reportes
+logs/*
+!logs/.gitkeep
+
+# Archivos del sistema y de editores
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
